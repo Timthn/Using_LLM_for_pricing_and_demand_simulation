@@ -1,0 +1,104 @@
+{
+  "snapshotDate": "2026-11-24",
+  "repo": "https://github.com/Timthn/Using_LLM_for_pricing_demand_simulation",
+  "acquisition": {
+    "mode": "manual extraction and verification from six original images embedded in the supplied Word document",
+    "urlHtmlStatus": "Product pages could not be read with all selected variants in the available interface.",
+    "deduplication": "White-phantom listing 494105116/53603621856 was pasted twice and is recorded once.",
+    "sourceDocument": "IEDA4420_Project_v0.docx"
+  },
+  "fx": {
+    "referenceDate": "2026-11-23",
+    "source": "https://www.bankofcanada.ca/rates/exchange/daily-exchange-rates/",
+    "cadPerCny": 0.2156,
+    "cadPerSgd": 1.1124,
+    "cnyPerCad": 4.638218923933209,
+    "cnyPerSgd": 5.159554730983302
+  },
+  "observations": [
+    {
+      "category": "粉水晶",
+      "competitor": "Liminéra Polaris",
+      "channel": "品牌官網",
+      "currency": "CAD",
+      "productPrice": 23,
+      "buyerShipping": 0,
+      "shippingStatus": "假設免運",
+      "size": "10 mm；手圍 16 cm",
+      "description": "淡粉偏通透；賣家主打星光",
+      "origin": "莫桑比亞（賣家標示）",
+      "url": "https://liminera.com/collections/clarity/products/polaris?variant=50014666391745",
+      "screenshot": "../Competitor Screen Cap/pink-liminera.png"
+    },
+    {
+      "category": "粉水晶",
+      "competitor": "Alluring Orb Clear Rose Quartz",
+      "channel": "蝦皮新加坡",
+      "currency": "SGD",
+      "productPrice": 20.8,
+      "buyerShipping": 0,
+      "shippingStatus": "假設免運",
+      "size": "10 mm；手圍未標示",
+      "description": "淡粉通透圓珠；截圖顯示店家休假",
+      "origin": "未標示",
+      "url": "https://shopee.sg/product/186397937/29363503562",
+      "screenshot": "../Competitor Screen Cap/pink-alluring-orb-shopee.png"
+    },
+    {
+      "category": "粉水晶",
+      "competitor": "Aura Haven Ice Clear",
+      "channel": "蝦皮新加坡",
+      "currency": "SGD",
+      "productPrice": 24,
+      "buyerShipping": 0,
+      "shippingStatus": "假設免運",
+      "size": "10 mm；手圍 16 cm",
+      "description": "淡粉通透素串；按單製作",
+      "origin": "未標示",
+      "url": "https://shopee.sg/product/291649866/14776087923",
+      "screenshot": "../Competitor Screen Cap/pink-aura-haven-shopee.png"
+    },
+    {
+      "category": "白幽靈",
+      "competitor": "天然白幽靈素串（草地款）",
+      "channel": "蝦皮新加坡",
+      "currency": "SGD",
+      "productPrice": 23.87,
+      "buyerShipping": 0,
+      "shippingStatus": "假設免運",
+      "size": "12.3 mm++；手圍未標示",
+      "description": "透明底，帶局部白霧；單圈圓珠",
+      "origin": "未標示",
+      "url": "https://shopee.sg/product/494105116/53603621856",
+      "screenshot": "../Competitor Screen Cap/white-grass-shopee.png"
+    },
+    {
+      "category": "白幽靈",
+      "competitor": "Home App",
+      "channel": "蝦皮新加坡",
+      "currency": "SGD",
+      "productPrice": 34,
+      "buyerShipping": 0,
+      "shippingStatus": "假設免運",
+      "size": "選中 12 mm；主圖標 11 mm／手圍至 17 cm",
+      "description": "白幽靈素串；價按 12 mm 選項記錄",
+      "origin": "未標示",
+      "url": "https://shopee.sg/product/746265340/21373744215",
+      "screenshot": "../Competitor Screen Cap/white-home-app-shopee.png"
+    },
+    {
+      "category": "白幽靈",
+      "competitor": "Fortune Wealth Pavilion",
+      "channel": "蝦皮新加坡",
+      "currency": "SGD",
+      "productPrice": 32.05,
+      "buyerShipping": 0,
+      "shippingStatus": "截圖顯示免運",
+      "size": "12 mm；約 17 顆；手圍未標示",
+      "description": "透明底帶白色分層；5A 為賣家標示",
+      "origin": "未標示",
+      "url": "https://shopee.sg/product/1440243465/57713529889",
+      "screenshot": "../Competitor Screen Cap/white-fortune-shopee.png"
+    }
+  ]
+}
