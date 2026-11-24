@@ -1,0 +1,9 @@
+{
+  "fixed_cost_sgd": 5.712696871628911,
+  "proportional_cost_share": 0.39,
+  "assumed_visits": 1000,
+  "benchmarks_sgd": {
+    "Cost-plus": 15.87,
+    "Shopee median": 22.4
+  }
+}

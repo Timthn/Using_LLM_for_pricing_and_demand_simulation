@@ -12,7 +12,9 @@ Each independent request receives one product-page PNG. The attached page is the
 >
 > Age: `{age}`. Gender: `{gender}`. Occupation or current status: `{occupation}`. Crystal jewellery purchase history: `{purchase_experience}`. You see the product page during the `{viewing_time}` Singapore-time window.
 >
-> Review the attached product page, including the image, specifications, delivery terms and displayed total price. Would you buy one bracelet today at the price shown, or leave without buying?
+> Look at the bracelet photo and read the listing's product details. Consider the look and colour, material, bead size, wrist fit and stated quality grade. Think about how the bracelet fits your preferences at the displayed total price. Check delivery or returns if they matter to your decision. Use the details shown on the listing.
+>
+> Would you place an order for one bracelet at the displayed price today, or keep browsing? Give the one factor that mattered most to your decision.
 >
 > Return one JSON object. Buy format `{"decision": 1, "reason": "One sentence explaining the choice."}`. Pass format `{"decision": 0, "reason": "One sentence explaining the choice."}`.
 
