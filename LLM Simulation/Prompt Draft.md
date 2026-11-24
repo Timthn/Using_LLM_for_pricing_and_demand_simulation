@@ -10,10 +10,10 @@ Each independent request receives one product-page PNG. The attached page is the
 
 > On a regular shopping day in Singapore, you click a Shopee product ad because the bracelet caught your interest. You have never bought from this particular shop.
 >
-> You are `{age}` years old. Your occupation or current status is `{occupation}`. Crystal jewellery purchase history: `{purchase_experience}`. You see the product page during the `{viewing_time}` Singapore-time window.
+> Age: `{age}`. Gender: `{gender}`. Occupation or current status: `{occupation}`. Crystal jewellery purchase history: `{purchase_experience}`. You see the product page during the `{viewing_time}` Singapore-time window.
 >
 > Review the attached product page, including the image, specifications, delivery terms and displayed total price. Would you buy one bracelet today at the price shown, or leave without buying?
 >
 > Return one JSON object. Buy format `{"decision": 1, "reason": "One sentence explaining the choice."}`. Pass format `{"decision": 0, "reason": "One sentence explaining the choice."}`.
 
-Product photography, specifications and delivery terms stay the same across price versions. Each price uses the same persona mix. This is a synthetic post-click audience. Age, occupation, purchase history and viewing time are scenario inputs. Interest in the ad is fixed across personas, and either purchase decision is valid. Past purchases refer to the product category across any retailer.
+Product photography, specifications and delivery terms stay the same across price versions. Each price uses the same persona mix. This is a synthetic post-click audience. Age, gender, occupation, purchase history and viewing time are scenario inputs. Interest in the ad is fixed across personas, and either purchase decision is valid. Past purchases refer to the product category across any retailer.
