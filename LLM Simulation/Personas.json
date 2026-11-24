@@ -1,0 +1,272 @@
+[
+  {
+    "persona_id": "SG01",
+    "age": 19,
+    "age_band": "18-24",
+    "occupation": "Polytechnic student",
+    "search_cohort": "Generic",
+    "search_query": "Crystal bead bracelet",
+    "weight": 0.03333333333333333
+  },
+  {
+    "persona_id": "SG02",
+    "age": 19,
+    "age_band": "18-24",
+    "occupation": "Polytechnic student",
+    "search_cohort": "Material",
+    "search_query": "Rose quartz bracelet",
+    "weight": 0.03333333333333333
+  },
+  {
+    "persona_id": "SG03",
+    "age": 19,
+    "age_band": "18-24",
+    "occupation": "Polytechnic student",
+    "search_cohort": "Specification",
+    "search_query": "Natural rose quartz 10 mm bracelet",
+    "weight": 0.03333333333333333
+  },
+  {
+    "persona_id": "SG04",
+    "age": 22,
+    "age_band": "18-24",
+    "occupation": "Part-time retail associate",
+    "search_cohort": "Generic",
+    "search_query": "Crystal bead bracelet",
+    "weight": 0.03333333333333333
+  },
+  {
+    "persona_id": "SG05",
+    "age": 22,
+    "age_band": "18-24",
+    "occupation": "Part-time retail associate",
+    "search_cohort": "Material",
+    "search_query": "Rose quartz bracelet",
+    "weight": 0.03333333333333333
+  },
+  {
+    "persona_id": "SG06",
+    "age": 22,
+    "age_band": "18-24",
+    "occupation": "Part-time retail associate",
+    "search_cohort": "Specification",
+    "search_query": "Natural rose quartz 10 mm bracelet",
+    "weight": 0.03333333333333333
+  },
+  {
+    "persona_id": "SG07",
+    "age": 24,
+    "age_band": "18-24",
+    "occupation": "Junior graphic designer",
+    "search_cohort": "Generic",
+    "search_query": "Crystal bead bracelet",
+    "weight": 0.03333333333333333
+  },
+  {
+    "persona_id": "SG08",
+    "age": 24,
+    "age_band": "18-24",
+    "occupation": "Junior graphic designer",
+    "search_cohort": "Material",
+    "search_query": "Rose quartz bracelet",
+    "weight": 0.03333333333333333
+  },
+  {
+    "persona_id": "SG09",
+    "age": 24,
+    "age_band": "18-24",
+    "occupation": "Junior graphic designer",
+    "search_cohort": "Specification",
+    "search_query": "Natural rose quartz 10 mm bracelet",
+    "weight": 0.03333333333333333
+  },
+  {
+    "persona_id": "SG10",
+    "age": 26,
+    "age_band": "25-34",
+    "occupation": "Customer service executive",
+    "search_cohort": "Generic",
+    "search_query": "Crystal bead bracelet",
+    "weight": 0.03333333333333333
+  },
+  {
+    "persona_id": "SG11",
+    "age": 26,
+    "age_band": "25-34",
+    "occupation": "Customer service executive",
+    "search_cohort": "Material",
+    "search_query": "Rose quartz bracelet",
+    "weight": 0.03333333333333333
+  },
+  {
+    "persona_id": "SG12",
+    "age": 26,
+    "age_band": "25-34",
+    "occupation": "Customer service executive",
+    "search_cohort": "Specification",
+    "search_query": "Natural rose quartz 10 mm bracelet",
+    "weight": 0.03333333333333333
+  },
+  {
+    "persona_id": "SG13",
+    "age": 29,
+    "age_band": "25-34",
+    "occupation": "Marketing executive",
+    "search_cohort": "Generic",
+    "search_query": "Crystal bead bracelet",
+    "weight": 0.03333333333333333
+  },
+  {
+    "persona_id": "SG14",
+    "age": 29,
+    "age_band": "25-34",
+    "occupation": "Marketing executive",
+    "search_cohort": "Material",
+    "search_query": "Rose quartz bracelet",
+    "weight": 0.03333333333333333
+  },
+  {
+    "persona_id": "SG15",
+    "age": 29,
+    "age_band": "25-34",
+    "occupation": "Marketing executive",
+    "search_cohort": "Specification",
+    "search_query": "Natural rose quartz 10 mm bracelet",
+    "weight": 0.03333333333333333
+  },
+  {
+    "persona_id": "SG16",
+    "age": 31,
+    "age_band": "25-34",
+    "occupation": "Software developer",
+    "search_cohort": "Generic",
+    "search_query": "Crystal bead bracelet",
+    "weight": 0.03333333333333333
+  },
+  {
+    "persona_id": "SG17",
+    "age": 31,
+    "age_band": "25-34",
+    "occupation": "Software developer",
+    "search_cohort": "Material",
+    "search_query": "Rose quartz bracelet",
+    "weight": 0.03333333333333333
+  },
+  {
+    "persona_id": "SG18",
+    "age": 31,
+    "age_band": "25-34",
+    "occupation": "Software developer",
+    "search_cohort": "Specification",
+    "search_query": "Natural rose quartz 10 mm bracelet",
+    "weight": 0.03333333333333333
+  },
+  {
+    "persona_id": "SG19",
+    "age": 34,
+    "age_band": "25-34",
+    "occupation": "Primary school teacher",
+    "search_cohort": "Generic",
+    "search_query": "Crystal bead bracelet",
+    "weight": 0.03333333333333333
+  },
+  {
+    "persona_id": "SG20",
+    "age": 34,
+    "age_band": "25-34",
+    "occupation": "Primary school teacher",
+    "search_cohort": "Material",
+    "search_query": "Rose quartz bracelet",
+    "weight": 0.03333333333333333
+  },
+  {
+    "persona_id": "SG21",
+    "age": 34,
+    "age_band": "25-34",
+    "occupation": "Primary school teacher",
+    "search_cohort": "Specification",
+    "search_query": "Natural rose quartz 10 mm bracelet",
+    "weight": 0.03333333333333333
+  },
+  {
+    "persona_id": "SG22",
+    "age": 36,
+    "age_band": "35-44",
+    "occupation": "Registered nurse",
+    "search_cohort": "Generic",
+    "search_query": "Crystal bead bracelet",
+    "weight": 0.03333333333333333
+  },
+  {
+    "persona_id": "SG23",
+    "age": 36,
+    "age_band": "35-44",
+    "occupation": "Registered nurse",
+    "search_cohort": "Material",
+    "search_query": "Rose quartz bracelet",
+    "weight": 0.03333333333333333
+  },
+  {
+    "persona_id": "SG24",
+    "age": 36,
+    "age_band": "35-44",
+    "occupation": "Registered nurse",
+    "search_cohort": "Specification",
+    "search_query": "Natural rose quartz 10 mm bracelet",
+    "weight": 0.03333333333333333
+  },
+  {
+    "persona_id": "SG25",
+    "age": 40,
+    "age_band": "35-44",
+    "occupation": "Small business owner",
+    "search_cohort": "Generic",
+    "search_query": "Crystal bead bracelet",
+    "weight": 0.03333333333333333
+  },
+  {
+    "persona_id": "SG26",
+    "age": 40,
+    "age_band": "35-44",
+    "occupation": "Small business owner",
+    "search_cohort": "Material",
+    "search_query": "Rose quartz bracelet",
+    "weight": 0.03333333333333333
+  },
+  {
+    "persona_id": "SG27",
+    "age": 40,
+    "age_band": "35-44",
+    "occupation": "Small business owner",
+    "search_cohort": "Specification",
+    "search_query": "Natural rose quartz 10 mm bracelet",
+    "weight": 0.03333333333333333
+  },
+  {
+    "persona_id": "SG28",
+    "age": 44,
+    "age_band": "35-44",
+    "occupation": "Operations supervisor",
+    "search_cohort": "Generic",
+    "search_query": "Crystal bead bracelet",
+    "weight": 0.03333333333333333
+  },
+  {
+    "persona_id": "SG29",
+    "age": 44,
+    "age_band": "35-44",
+    "occupation": "Operations supervisor",
+    "search_cohort": "Material",
+    "search_query": "Rose quartz bracelet",
+    "weight": 0.03333333333333333
+  },
+  {
+    "persona_id": "SG30",
+    "age": 44,
+    "age_band": "35-44",
+    "occupation": "Operations supervisor",
+    "search_cohort": "Specification",
+    "search_query": "Natural rose quartz 10 mm bracelet",
+    "weight": 0.03333333333333333
+  }
+]
