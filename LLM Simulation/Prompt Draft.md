@@ -16,4 +16,4 @@ Each independent request receives one product-page PNG. The attached page is the
 >
 > Return one JSON object. Buy format `{"decision": 1, "reason": "One sentence explaining the choice."}`. Pass format `{"decision": 0, "reason": "One sentence explaining the choice."}`.
 
-Product photography, specifications and delivery terms stay the same across price versions. Each price uses the same persona mix. This is a synthetic post-click audience. Age, gender, occupation, purchase history and viewing time are scenario inputs. Interest in the ad is fixed across personas, and either purchase decision is valid. Past purchases refer to the product category across any retailer.
+Product photography, specifications and delivery terms stay the same across price versions. Each price uses the same synthetic post-click audience, with an assumed mix of 80% women and 20% men. Age, gender, occupation, purchase history and viewing time are scenario inputs. Interest in the ad is fixed across personas, and either purchase decision is valid. Past purchases refer to the product category across any retailer.
